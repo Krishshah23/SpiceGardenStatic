@@ -128,3 +128,7 @@ Example markdown:
 - This repository currently uses a static `localStorage` auth flow for the HTML version.
 - The SQL and `Web.config` files reflect the original ASP.NET backend design.
 - If you later connect the backend, you can replace the browser-side session logic in `auth.js` with server authentication.
+
+#Deployment 
+
+Deployed on : spicegarden.kreesh.me

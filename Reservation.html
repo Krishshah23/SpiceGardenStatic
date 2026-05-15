@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Reserve your table at Spice Garden Indian Restaurant. Easy online booking with instant confirmation." />
+<title>Reservations | Spice Garden Indian Restaurant</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="Site.css" />
+</head>
+<body>
+<div class="site-page">
+<header class="site-header">
+<nav class="nav-wrapper">
+<a href="index.html" class="nav-logo"><span class="nav-logo-icon"><i class="fas fa-utensils"></i></span><span class="nav-logo-text">Spice <span>Garden</span></span></a>
+<div class="nav-menu" id="navMenu">
+<a href="index.html">Home</a><a href="Menu.html">Menu</a><a href="Reservation.html">Reservations</a><a href="Gallery.html">Gallery</a><a href="About.html">About</a><a href="Contact.html">Contact</a><span class="nav-menu-divider"></span><a href="Login.html" class="nav-auth-link nav-auth-secondary">Sign In</a><a href="Register.html" class="nav-auth-link nav-auth-primary">Sign Up</a>
+</div>
+<button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+</nav>
+</header>
+<main class="site-main-content">
+<section class="reservation-section">
+<div class="container">
+<div class="section-divider"></div>
+<h1 class="section-title">Reserve Your Table</h1>
+<p class="section-subtitle">Bookings are handled instantly in your browser on static hosting</p>
+<div class="reservation-wrapper">
+<div class="reservation-info animate-fade-in-up">
+<div class="reservation-info-icon"><i class="fas fa-utensils"></i></div>
+<h2>Dining at Spice Garden</h2>
+<p>Experience the warmth of Indian hospitality in our elegantly designed dining room. Whether it is a romantic dinner for two or a celebration with family, we will make your evening truly special.</p>
+<p><strong style="color:#F0C75E;"><i class="fas fa-map-marker-alt"></i> Location:</strong><br />42 Curry Lane, Melbourne VIC 3000</p>
+<p><strong style="color:#F0C75E;"><i class="fas fa-phone-alt"></i> Phone:</strong><br />(03) 9876 5432</p>
+</div>
+<div class="reservation-form-panel animate-fade-in-up">
+<h2>Book a Table</h2>
+<div id="reservationMessage" class="status-message" style="display:none;"></div>
+<form id="reservationForm">
+<div class="form-group">
+<label for="txtName">Full Name <span class="required">*</span></label>
+<input id="txtName" class="form-control" required placeholder="Your name" />
+<small style="display:block;margin-top:6px;color:var(--clr-text-light);font-size:0.84rem;">Please enter the name for the reservation.</small>
+</div>
+<div class="form-group">
+<label for="txtEmail">Email Address <span class="required">*</span></label>
+<input id="txtEmail" type="email" class="form-control" required placeholder="name@example.com" />
+</div>
+<div class="form-group">
+<label for="txtPhone">Phone Number <span class="required">*</span></label>
+<input id="txtPhone" class="form-control" required placeholder="04XX XXX XXX" />
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="txtDate">Date <span class="required">*</span></label>
+<input id="txtDate" type="date" class="form-control" required />
+</div>
+<div class="form-group">
+<label for="ddlTime">Time <span class="required">*</span></label>
+<select id="ddlTime" class="form-control" required>
+<option value="">- Select Time -</option>
+<option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option>
+</select>
+</div>
+</div>
+<div class="form-group">
+<label for="txtGuests">Number of Guests <span class="required">*</span></label>
+<input id="txtGuests" type="number" min="1" max="20" class="form-control" required placeholder="2" />
+</div>
+<div class="form-group">
+<label for="txtRequests">Special Requests</label>
+<textarea id="txtRequests" class="form-control" rows="3" placeholder="Any dietary requirements, allergies, or special occasions..."></textarea>
+</div>
+<button class="btn-submit" type="submit">Confirm Reservation</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="footer-grid">
+<div class="footer-brand">
+<h3><i class="fas fa-utensils"></i> Spice Garden</h3>
+<p>Bringing the authentic flavours of India to your table since 2010. Every dish is crafted with love, tradition, and the finest spices sourced directly from India.</p>
+<div class="footer-social"><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a><a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a></div>
+</div>
+<div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="Menu.html">Our Menu</a></li><li><a href="Reservation.html">Book a Table</a></li><li><a href="Gallery.html">Gallery</a></li><li><a href="About.html">About Us</a></li><li><a href="Contact.html">Contact</a></li></ul></div>
+<div class="footer-col"><h4>Opening Hours</h4><ul><li><a href="#">Mon - Thu: 11am - 10pm</a></li><li><a href="#">Fri - Sat: 11am - 11pm</a></li><li><a href="#">Sunday: 12pm - 9pm</a></li></ul></div>
+<div class="footer-col"><h4>Contact Us</h4><p><i class="fas fa-map-marker-alt"></i> 42 Curry Lane, Melbourne VIC 3000</p><p><i class="fas fa-phone"></i> (03) 9876 5432</p><p><i class="fas fa-envelope"></i> hello@spicegarden.com.au</p></div>
+</div>
+<div class="footer-bottom"><p>&copy; 2026 Spice Garden Indian Restaurant. All rights reserved. | Designed for ICT207 Web Development</p></div>
+</footer>
+</div>
+<script>
+document.getElementById('navToggle').addEventListener('click', function () { document.getElementById('navMenu').classList.toggle('active'); });
+document.getElementById('reservationForm').addEventListener('submit', function(e){ e.preventDefault(); var msg = document.getElementById('reservationMessage'); msg.style.display = 'block'; msg.className = 'status-message success'; msg.textContent = 'Reservation submitted successfully. We will contact you shortly.'; this.reset(); });
+document.querySelectorAll('.nav-menu a').forEach(function(link){ var page=(location.pathname.split('/').pop()||'index.html'); if(link.getAttribute('href')===page){ link.classList.add('active'); }});
+</script>
+</body>
+</html>

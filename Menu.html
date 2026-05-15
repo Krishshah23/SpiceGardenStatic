@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Explore our menu - Starters, Mains, Desserts, and Drinks. Authentic Indian cuisine at Spice Garden." />
+<title>Menu | Spice Garden Indian Restaurant</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="Site.css" />
+</head>
+<body>
+<div class="site-page">
+<header class="site-header">
+<nav class="nav-wrapper">
+<a href="index.html" class="nav-logo"><span class="nav-logo-icon"><i class="fas fa-utensils"></i></span><span class="nav-logo-text">Spice <span>Garden</span></span></a>
+<div class="nav-menu" id="navMenu"><a href="index.html">Home</a><a href="Menu.html">Menu</a><a href="Reservation.html">Reservations</a><a href="Gallery.html">Gallery</a><a href="About.html">About</a><a href="Contact.html">Contact</a><span class="nav-menu-divider"></span><a href="Login.html" class="nav-auth-link nav-auth-secondary">Sign In</a><a href="Register.html" class="nav-auth-link nav-auth-primary">Sign Up</a></div>
+<button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+</nav>
+</header>
+<main class="site-main-content">
+<section class="menu-section"><div class="container"><div class="section-divider"></div><h1 class="section-title">Our Menu</h1><p class="section-subtitle">Freshly prepared dishes inspired by the Spice Garden kitchen</p><div class="category-filters"><span class="category-btn category-btn-active">All</span><span class="category-btn">Starters</span><span class="category-btn">Mains</span><span class="category-btn">Desserts</span><span class="category-btn">Drinks</span></div><div class="menu-grid">
+<div class="menu-card animate-fade-in"><div class="menu-card-img-wrapper"><img src="images/samosa.png" alt="Vegetable Samosas" class="menu-card-img" /></div><div class="menu-card-body"><span class="menu-card-category">Starters</span><h3>Crispy Samosas</h3><p>Golden pastry parcels filled with spiced potatoes and peas, served with chutney.</p><div class="menu-card-footer"><span class="menu-price">$10.90</span></div></div></div>
+<div class="menu-card animate-fade-in"><div class="menu-card-img-wrapper"><img src="images/butter-chicken.png" alt="Butter Chicken" class="menu-card-img" /></div><div class="menu-card-body"><span class="menu-card-category">Mains</span><h3>Butter Chicken</h3><p>Tender chicken simmered in a velvety tomato-cream sauce with aromatic spices.</p><div class="menu-card-footer"><span class="menu-price">$22.90</span></div></div></div>
+<div class="menu-card animate-fade-in"><div class="menu-card-img-wrapper"><img src="images/biryani.png" alt="Hyderabadi Biryani" class="menu-card-img" /></div><div class="menu-card-body"><span class="menu-card-category">Mains</span><h3>Hyderabadi Biryani</h3><p>Fragrant basmati rice layered with marinated chicken, saffron, and crispy onions.</p><div class="menu-card-footer"><span class="menu-price">$24.90</span></div></div></div>
+<div class="menu-card animate-fade-in"><div class="menu-card-img-wrapper"><img src="images/gulab-jamun.png" alt="Gulab Jamun" class="menu-card-img" /></div><div class="menu-card-body"><span class="menu-card-category">Desserts</span><h3>Gulab Jamun</h3><p>Soft milk dumplings soaked in fragrant rose syrup.</p><div class="menu-card-footer"><span class="menu-price">$9.90</span></div></div></div>
+<div class="menu-card animate-fade-in"><div class="menu-card-img-wrapper"><img src="images/mango-lassi.png" alt="Mango Lassi" class="menu-card-img" /></div><div class="menu-card-body"><span class="menu-card-category">Drinks</span><h3>Mango Lassi</h3><p>Creamy Alphonso mango yoghurt smoothie.</p><div class="menu-card-footer"><span class="menu-price">$8.50</span></div></div></div>
+</div></div></section>
+</main>
+<footer class="site-footer">
+<div class="footer-grid">
+<div class="footer-brand"><h3><i class="fas fa-utensils"></i> Spice Garden</h3><p>Bringing the authentic flavours of India to your table since 2010. Every dish is crafted with love, tradition, and the finest spices sourced directly from India.</p></div>
+<div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="Menu.html">Our Menu</a></li><li><a href="Reservation.html">Book a Table</a></li><li><a href="Gallery.html">Gallery</a></li><li><a href="About.html">About Us</a></li><li><a href="Contact.html">Contact</a></li></ul></div>
+<div class="footer-col"><h4>Opening Hours</h4><ul><li><a href="#">Mon - Thu: 11am - 10pm</a></li><li><a href="#">Fri - Sat: 11am - 11pm</a></li><li><a href="#">Sunday: 12pm - 9pm</a></li></ul></div>
+<div class="footer-col"><h4>Contact Us</h4><p><i class="fas fa-map-marker-alt"></i> 42 Curry Lane, Melbourne VIC 3000</p><p><i class="fas fa-phone"></i> (03) 9876 5432</p><p><i class="fas fa-envelope"></i> hello@spicegarden.com.au</p></div>
+</div>
+<div class="footer-bottom"><p>&copy; 2026 Spice Garden Indian Restaurant. All rights reserved.</p></div>
+</footer>
+</div>
+<script>document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('navMenu').classList.toggle('active')});</script>
+</body>
+</html>
+

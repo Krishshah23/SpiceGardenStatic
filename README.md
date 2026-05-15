@@ -1,6 +1,6 @@
-# Spice Garden Static Website
+# Spice Garden Website
 
-Spice Garden is a restaurant website for an Indian dining experience. This repository contains the static front-end version of the project with a polished restaurant theme, customer authentication demo, profile dashboard, admin dashboard, menu pages, reservation form, contact page, and custom error pages.
+Spice Garden is a restaurant website for an Indian dining experience. This repository contains the front-end version of the project with a polished restaurant theme, customer authentication demo, profile dashboard, admin dashboard, menu pages, reservation form, contact page, and custom error pages.
 
 ## Project Overview
 

@@ -1269,6 +1269,15 @@ select.form-control {
     padding: 0 24px;
 }
 
+.footer-bottom a {
+    color: var(--clr-gold);
+    font-weight: 600;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
 /* ---------- ANIMATIONS ---------- */
 @keyframes fadeInUp {
     from {
